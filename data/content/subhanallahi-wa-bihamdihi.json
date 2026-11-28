@@ -1,0 +1,44 @@
+{
+  "id": "subhanallahi-wa-bihamdihi",
+  "type": "dua",
+  "title": {
+    "bn": "সমুদ্রের ফেনা সমান গুনাহ মাফ",
+    "en": "Subhanallahi wa Bihamdihi"
+  },
+  "subtitle": "সকাল-সন্ধ্যায় ১০০ বার",
+  "content": {
+    "items": [
+      {
+        "id": 1,
+                "position": "center",
+        "showDivider": false,
+        "text": "سُبۡحَانَ اللّٰهِ وَبِحَمۡدِهٖ",
+        "pronunciation": "সুবহা-নাল্লা-হি ওয়া বিহামদিহী।",
+        "translation": "ঘোষণা করছি আল্লাহর পবিত্রতা, তাঁর প্রশংসা ও কৃতজ্ঞতাসহ।",
+        "words": [
+          { "ar": "سُبۡحَانَ", "bn": "পবিত্রতা\n (ঘোষণা করছি)" },
+          { "ar": "اللّٰهِ", "bn": "আল্লাহর" },
+          { "ar": "وَبِحَمۡدِهٖ", "bn": "এবং তাঁর প্রশংসা \nও কৃতজ্ঞতাসহ" }
+        ]
+      }
+    ],
+    "fullTranslation": "",
+    "reference": "",
+    "virtue": "সকাল ও সন্ধ্যায় যে ব্যক্তি ১০০ বার এই বাক্য পাঠ করবে কিয়ামতের দিন তার চেয়ে বেশি সাওয়াব নিয়ে কেউ উপস্থিত হতে পারবে না। অবশ্য যে এই পরিমাণ বা এর চেয়ে বেশি পড়েছে সে ভিন্ন। অপর বর্ণনায় এসেছে, এ বাক্য ১০০ বার বললে তার সমুদ্রের ফেনা পরিমাণ গুনাহ থাকলেও ক্ষমা করে দেওয়া হবে।",
+    "source": "মুসলিম, ২৬৯২ (শামেলা)।"
+  },
+  "settings": {
+    "textSize": {
+      "web": { "text": 90, "wordByWord": 14, "translation": 18 },
+      "mobile": { "text": 48, "wordByWord": 12, "translation": 16 }
+    },
+    "show": {
+      "wordByWordTranslation": true,
+      "translation": true,
+      "fullTranslation": false,
+      "reference": false,
+      "divider": true
+    },
+    "dividerMargin": 0
+  }
+}

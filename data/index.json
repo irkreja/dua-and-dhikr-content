@@ -1,5 +1,5 @@
 {
-  "version": "1.0.28",
+  "version": "1.0.29",
   "items": [
     {
       "id": "adhan-response",
@@ -34,6 +34,26 @@
       }
     },
     {
+      "id": "allahumma-baid-bayni-wa-bayna-khatayaya",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "গুনাহ থেকে দূরত্ব ও পবিত্রতার দু‘আ",
+        "en": "Dua for Distance from Sins and Purification"
+      }
+    },
+    {
+      "id": "allahumma-hab-li-hamdan-wa-hab-li-majdan",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "সম্মান, মর্যাদা ও সম্পদের দু‘আ",
+        "en": "Dua for Praise, Honor and Sufficient Wealth"
+      }
+    },
+    {
       "id": "allahumma-ighfir-li-dhanbi-kullahu",
       "types": [
         "dua"
@@ -51,6 +71,16 @@
       "title": {
         "bn": "লাইলাতুল কদরের দু‘আ (ক্ষমা প্রার্থনা)",
         "en": "Dua for Laylatul Qadr (Seeking Forgiveness)"
+      }
+    },
+    {
+      "id": "allahumma-inni-asaluka-al-jannah",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "জান্নাত প্রার্থনা ও জাহান্নাম থেকে আশ্রয়ের দু‘আ",
+        "en": "Dua for Asking Jannah and Seeking Refuge from the Fire"
       }
     },
     {
@@ -178,12 +208,22 @@
       }
     },
     {
-      "id": "dua-for-pardon-and-safety-in-dunya-and-akhirah",
+      "id": "dua-for-pardon-and-safety-in-dunya-and-akhirah-short",
       "types": [
         "dua"
       ],
       "title": {
         "bn": "দুনিয়া ও আখিরাতে ক্ষমা এবং নিরাপত্তার জন্য দু‘আ",
+        "en": "Dua for Pardon and Safety in Dunya and Akhirah"
+      }
+    },
+    {
+      "id": "dua-for-pardon-and-safety-in-dunya-and-akhirah",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "দুনিয়া ও আখিরাতে ক্ষমা এবং নিরাপত্তার জন্য দু‘আ",
         "en": "Dua for Pardon and Safety in Dunya and Akhirah"
       }
     },
@@ -653,6 +693,16 @@
       }
     },
     {
+      "id": "rabbi-ighfir-li-wa-tub-alayya",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "ক্ষমা ও তাওবা কবুলের দু‘আ",
+        "en": "Dua for Forgiveness and Acceptance of Repentance"
+      }
+    },
+    {
       "id": "rabbi-inni-lima-anzalta-ilayya",
       "types": [
         "dua"
@@ -711,6 +761,16 @@
       "title": {
         "bn": "চার কালিমার তাসবীহ (সৃষ্টির সংখ্যা পরিমাণ তাসবীহ)",
         "en": "Tasbih of the Four Phrases (Equal to the Number of His Creation)"
+      }
+    },
+    {
+      "id": "subhanallahi-wa-bihamdihi",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "সমুদ্রের ফেনা সমান গুনাহ মাফ",
+        "en": "Subhanallahi wa Bihamdihi"
       }
     },
     {

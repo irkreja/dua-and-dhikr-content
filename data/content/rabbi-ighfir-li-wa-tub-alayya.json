@@ -1,0 +1,50 @@
+{
+  "id": "rabbi-ighfir-li-wa-tub-alayya",
+  "type": "dua",
+  "title": {
+    "bn": "ক্ষমা ও তাওবা কবুলের দু‘আ",
+    "en": "Dua for Forgiveness and Acceptance of Repentance"
+  },
+  "subtitle": "সকাল-সন্ধ্যায় ১০০ বার",
+  "content": {
+    "items": [
+      {
+        "id": 1,
+        "showDivider": false,
+        "text": "رَبِّ ٱغْفِرْ لِيْ وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ ٱلتَّوَّابُ ٱلْغَفُوْرُ (ٱلرَّحِيْمُ)",
+        "pronunciation": "রাব্বিগফির লী ওয়া তুব ‘আলাইয়্যা, ইন্নাকা আনতাত তাউওয়া-বুল গাফূরু (আর-রাহীমু)।",
+        "translation": "হে আমার রব, আমাকে ক্ষমা করুন এবং আমার তাওবা কবুল করুন। নিশ্চয়ই আপনিই তাওবা কবুলকারী, অত্যন্ত ক্ষমাশীল (পরম দয়ালু)।",
+        "words": [
+          { "ar": "رَبِّ", "bn": "হে আমার রব" },
+          { "ar": "ٱغْفِرْ", "bn": "ক্ষমা করুন" },
+          { "ar": "لِيْ", "bn": "আমাকে" },
+          { "ar": "وَتُبْ", "bn": "এবং তাওবা কবুল করুন" },
+          { "ar": "عَلَيَّ", "bn": "আমার প্রতি" },
+          { "ar": "إِنَّكَ", "bn": "নিশ্চয়ই আপনি" },
+          { "ar": "أَنْتَ", "bn": "আপনিই" },
+          { "ar": "ٱلتَّوَّابُ", "bn": "তাওবা কবুলকারী" },
+          { "ar": "ٱلْغَفُوْرُ", "bn": "অতি ক্ষমাশীল" },
+          { "ar": "(ٱلرَّحِيْمُ)", "bn": "(পরম দয়ালু)" }
+        ]
+      }
+    ],
+    "fullTranslation": "",
+    "reference": "",
+    "virtue": "",
+    "source": "Dua"
+  },
+  "settings": {
+    "textSize": {
+      "web": { "text": 90, "wordByWord": 14, "translation": 18 },
+      "mobile": { "text": 40, "wordByWord": 8, "translation": 12 }
+    },
+    "show": {
+      "wordByWordTranslation": true,
+      "translation": true,
+      "fullTranslation": false,
+      "reference": false,
+      "divider": true
+    },
+    "dividerMargin": 0
+  }
+}

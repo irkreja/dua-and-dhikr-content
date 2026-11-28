@@ -221,9 +221,8 @@
   },
   "settings": {
     "textSize": {
-      "text": 48,
-      "wordByWord": 14,
-      "translation": 18
+      "web": { "text": 48, "wordByWord": 14, "translation": 18 },
+      "mobile": { "text": 28, "wordByWord": 8, "translation": 12 }
     },
     "show": {
       "wordByWordTranslation": true,

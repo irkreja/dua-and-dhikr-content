@@ -54,7 +54,10 @@
     "reference": "তিরমিজী, হাদীস নং- ৩৪৯২; আবু দাউদ, হাদীস নং- ১৫৫১; মুসনাদে আহমাদ, হাদীস নং- ২২২১১;"
   },
   "settings": {
-    "textSize": { "text": 61, "wordByWord": 14, "translation": 18 },
+    "textSize": {
+      "web": { "text": 61, "wordByWord": 14, "translation": 16 },
+      "mobile": { "text": 36, "wordByWord": 10, "translation": 14 }
+    },
     "show": {
       "wordByWordTranslation": true,
       "translation": true,
