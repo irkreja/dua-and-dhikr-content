@@ -1,0 +1,82 @@
+{
+  "id": "dua-in-times-of-distress-04",
+  "types": [
+    "dua"
+  ],
+  "title": {
+    "bn": "দু‘আ ইউনুস",
+    "en": "Dua in Times of Distress"
+  },
+  "content": {
+    "items": [
+      {
+        "id": 1,
+        "text": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَٰنَكَ إِنِّيْ كُنْتُ مِنَ ٱلظَّٰلِمِيْنَ",
+        "translation": "",
+        "showDivider": false,
+        "words": [
+          {
+            "ar": "لَا",
+            "bn": "নেই"
+          },
+          {
+            "ar": "إِلَٰهَ",
+            "bn": "উপাস্য"
+          },
+          {
+            "ar": "إِلَّا",
+            "bn": "ছাড়া"
+          },
+          {
+            "ar": "أَنْتَ",
+            "bn": "আপনি"
+          },
+          {
+            "ar": "سُبْحَٰنَكَ",
+            "bn": "আপনি মহাপবিত্র"
+          },
+          {
+            "ar": "إِنِّيْ",
+            "bn": "নিশ্চয়ই আমি"
+          },
+          {
+            "ar": "كُنْتُ",
+            "bn": "ছিলাম"
+          },
+          {
+            "ar": "مِنَ",
+            "bn": "অন্তর্ভুক্ত / থেকে"
+          },
+          {
+            "ar": "ٱلظَّٰلِمِيْنَ",
+            "bn": "যালিমদের"
+          }
+        ]
+      }
+    ],
+    "fullTranslation": "আপনি ছাড়া কোনো সত্য উপাস্য নেই, আপনি মহাপবিত্র। নিশ্চয়ই আমি যালিমদের অন্তর্ভুক্ত ছিলাম।",
+    "reference": "সূরা আল-আম্বিয়া, ২১:৮৭"
+  },
+  "settings": {
+    "textSize": {
+      "web": {
+        "text": 48,
+        "wordByWord": 14,
+        "translation": 18
+      },
+      "mobile": {
+        "text": 48,
+        "wordByWord": 8,
+        "translation": 12
+      }
+    },
+    "show": {
+      "wordByWordTranslation": true,
+      "translation": true,
+      "fullTranslation": true,
+      "reference": true,
+      "divider": true
+    },
+    "dividerMargin": 0
+  }
+}

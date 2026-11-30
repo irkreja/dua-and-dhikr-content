@@ -1,0 +1,72 @@
+{
+  "id": "dua-for-the-qalb-01",
+  "types": ["dua"],
+  "title": {
+    "bn": "অন্তরের অবিচলতার দু‘আ",
+    "en": ""
+  },
+  "content": {
+    "items": [
+      {
+        "id": 1,
+        "text": "يَاْ مُقَلِّبَ ٱلْقُلُوْبِ ثَبِّتْ قَلْبِيْ عَلَىٰ دِيْنِكَ",
+        "translation": "",
+        "words": [
+          {
+            "ar": "يَاْ",
+            "bn": "হে"
+          },
+          {
+            "ar": "مُقَلِّبَ",
+            "bn": "পরিবর্তনকারী"
+          },
+          {
+            "ar": "ٱلْقُلُوْبِ",
+            "bn": "অন্তরসমূহের"
+          },
+          {
+            "ar": "ثَبِّتْ",
+            "bn": "অবিচল"
+          },
+          {
+            "ar": "قَلْبِيْ",
+            "bn": "আমার অন্তরকে"
+          },
+          {
+            "ar": "عَلَىٰ",
+            "bn": "ওপর"
+          },
+          {
+            "ar": "دِيْنِكَ.",
+            "bn": "আপনার দ্বীনের"
+          }
+        ]
+      }
+    ],
+    "fullTranslation": "হে অন্তরসমূহের পরিবর্তনকারী! আমার অন্তরকে আপনার দ্বীনের উপর অবিচল রাখুন।",
+    "reference": "তিরমিযী: ২১৪০, ইবনে মাজাহ: ৩৮৩৪"
+  },
+  "settings": {
+    "textSize": {
+      "web": {
+        "text": 32,
+        "wordByWord": 14,
+        "translation": 16
+      },
+      "mobile": {
+        "text": 60,
+        "wordByWord": 10,
+        "translation": 12
+      }
+    },
+    "gap": { "wordByWord": 20 },
+    "show": {
+      "wordByWordTranslation": true,
+      "translation": true,
+      "fullTranslation": true,
+      "reference": true,
+      "divider": true
+    },
+    "dividerMargin": 0
+  }
+}

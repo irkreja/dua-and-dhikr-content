@@ -1,5 +1,5 @@
 {
-  "version": "1.0.29",
+  "version": "1.0.30",
   "items": [
     {
       "id": "adhan-response",
@@ -290,6 +290,56 @@
       }
     },
     {
+      "id": "dua-for-the-qalb-01",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "অন্তরের অবিচলতার দু‘আ",
+        "en": ""
+      }
+    },
+    {
+      "id": "dua-for-the-qalb-02",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "দুর্বলতা ও কবরের আযাব থেকে আশ্রয়ের দু‘আ",
+        "en": ""
+      }
+    },
+    {
+      "id": "dua-for-the-qalb-03",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "নফসের তাকওয়া ও পরিশুদ্ধির দু‘আ",
+        "en": ""
+      }
+    },
+    {
+      "id": "dua-for-the-qalb-04",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "চারটি বিষয় থেকে আশ্রয়ের দু‘আ",
+        "en": ""
+      }
+    },
+    {
+      "id": "dua-for-the-qalb-05",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "আল্লাহর ভয়ে অশ্রু ঝরানোর দু‘আ",
+        "en": ""
+      }
+    },
+    {
       "id": "dua-for-the-qalb",
       "types": [
         "dua"
@@ -308,6 +358,56 @@
         "ar": "زِیَارَةُ الۡقُبُوۡرِ",
         "bn": "কবর যিয়ারতের দু‘আ",
         "en": "Dua for Visiting the Graves"
+      }
+    },
+    {
+      "id": "dua-in-times-of-distress-01",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "ইস্তিগাসা (ٱلِٱسْتِغَاثَةُ): সংকটে আকুল সাহায্য প্রার্থনার দু‘আ",
+        "en": "Dua in Times of Distress"
+      }
+    },
+    {
+      "id": "dua-in-times-of-distress-02",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "ইস্তিগাসা (ٱلِٱسْتِغَاثَةُ): কঠিন বিপদাপদের সময় দু‘আ",
+        "en": "Dua in Times of Distress"
+      }
+    },
+    {
+      "id": "dua-in-times-of-distress-03",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "রহমতের আশা ও নিজের ওপর ছেড়ে না দেওয়ার জন্য দু‘আ",
+        "en": "Dua in Times of Distress"
+      }
+    },
+    {
+      "id": "dua-in-times-of-distress-04",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "দু‘আ ইউনুস",
+        "en": "Dua in Times of Distress"
+      }
+    },
+    {
+      "id": "dua-in-times-of-distress-05",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "বিপদাপদের সময় পাঠ করার দু‘আ",
+        "en": "Dua in Times of Distress"
       }
     },
     {

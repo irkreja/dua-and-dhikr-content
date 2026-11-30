@@ -1,0 +1,74 @@
+{
+  "id": "dua-in-times-of-distress-05",
+  "types": [
+    "dua"
+  ],
+  "title": {
+    "bn": "বিপদাপদের সময় পাঠ করার দু‘আ",
+    "en": "Dua in Times of Distress"
+  },
+  "content": {
+    "items": [
+      {
+        "id": 1,
+        "text": "ٱللَّٰهُ، ٱللَّٰهُ رَبِّيْ، لَا أُشْرِكُ بِهِ شَيْئًا",
+        "translation": "",
+        "showDivider": false,
+        "words": [
+          {
+            "ar": "ٱللَّٰهُ،",
+            "bn": "আল্লাহ"
+          },
+          {
+            "ar": "ٱللَّٰهُ",
+            "bn": "আল্লাহ"
+          },
+          {
+            "ar": "رَبِّيْ،",
+            "bn": "আমার রব"
+          },
+          {
+            "ar": "لَا",
+            "bn": "না"
+          },
+          {
+            "ar": "أُشْرِكُ",
+            "bn": "আমি শরীক করি"
+          },
+          {
+            "ar": "بِهِ",
+            "bn": "তাঁর সাথে"
+          },
+          {
+            "ar": "شَيْئًا",
+            "bn": "কোনো কিছুকেই"
+          }
+        ]
+      }
+    ],
+    "fullTranslation": "আল্লাহ, আল্লাহই আমার রব; আমি তাঁর সাথে কোনো কিছুকেই শরীক করি না।",
+    "reference": "(সুনানে আবু দাউদ: ১৫২৫, সুনানে ইবনে মাজাহ: ৩৮৮২)"
+  },
+  "settings": {
+    "textSize": {
+      "web": {
+        "text": 36,
+        "wordByWord": 14,
+        "translation": 18
+      },
+      "mobile": {
+        "text": 40,
+        "wordByWord": 8,
+        "translation": 12
+      }
+    },
+    "show": {
+      "wordByWordTranslation": true,
+      "translation": true,
+      "fullTranslation": true,
+      "reference": true,
+      "divider": true
+    },
+    "dividerMargin": 0
+  }
+}
