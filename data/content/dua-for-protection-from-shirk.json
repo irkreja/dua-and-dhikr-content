@@ -1,0 +1,49 @@
+{
+  "id": "dua-for-protection-from-shirk",
+  "types": ["dua"],
+  "title": {
+    "bn": "শির্ক থেকে আশ্রয় ও ক্ষমা প্রার্থনার দু‘আ",
+    "en": "Dua for Protection from Shirk"
+  },
+  "content": {
+    "items": [
+      {
+        "id": 1,
+        "text": "ٱللَّٰهُمَّ إِنِّيْ أَعُوْذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ",
+        "translation": "হে আল্লাহ! আমি জ্ঞাতসারে আপনার সাথে শির্ক করা থেকে আপনার নিকট আশ্রয় চাই এবং অজ্ঞাতসারে (শির্ক) হয়ে গেলে তার জন্য ক্ষমা চাই।",
+        "showDivider": false,
+        "words": [
+          { "ar": "ٱللَّٰهُمَّ", "bn": "হে আল্লাহ" },
+          { "ar": "إِنِّيْ", "bn": "নিশ্চয় আমি" },
+          { "ar": "أَعُوْذُ", "bn": "আশ্রয় চাই" },
+          { "ar": "بِكَ", "bn": "আপনার কাছে" },
+          { "ar": "أَنْ", "bn": "যে" },
+          { "ar": "أُشْرِكَ", "bn": "আমি শির্ক করি" },
+          { "ar": "بِكَ", "bn": "আপনার সাথে" },
+          { "ar": "وَأَنَا", "bn": "এবং আমি" },
+          { "ar": "أَعْلَمُ،", "bn": "জানি (জেনেশুনে)" },
+          { "ar": "وَأَسْتَغْفِرُكَ", "bn": "এবং আমি আপনার কাছে ক্ষমা চাই" },
+          { "ar": "لِمَا", "bn": "তার জন্য যা" },
+          { "ar": "لَا", "bn": "না" },
+          { "ar": "أَعْلَمُ", "bn": "আমি জানি" }
+        ]
+      }
+    ],
+    "fullTranslation": "",
+    "reference": ""
+  },
+  "settings": {
+    "textSize": {
+      "web": { "text": 36, "wordByWord": 14, "translation": 18 },
+      "mobile": { "text": 36, "wordByWord": 8, "translation": 12 }
+    },
+    "show": {
+      "wordByWordTranslation": true,
+      "translation": true,
+      "fullTranslation": false,
+      "reference": false,
+      "divider": true
+    },
+    "dividerMargin": 0
+  }
+}

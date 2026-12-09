@@ -1,5 +1,5 @@
 {
-  "version": "1.0.31",
+  "version": "1.0.32",
   "items": [
     {
       "id": "adhan-response",
@@ -245,6 +245,16 @@
       "title": {
         "bn": "দাজ্জালের ফিতনা থেকে আশ্রয়ের দু’আ",
         "en": "Seeking Refuge from the Trial of the Dajjal"
+      }
+    },
+    {
+      "id": "dua-for-protection-from-shirk",
+      "types": [
+        "dua"
+      ],
+      "title": {
+        "bn": "শির্ক থেকে আশ্রয় ও ক্ষমা প্রার্থনার দু‘আ",
+        "en": "Dua for Protection from Shirk"
       }
     },
     {
